@@ -1,0 +1,12 @@
+^experiments$
+^reference$
+^requirements\.txt$
+^README\.md$
+^LICENSE$
+^\.git(ignore)?$
+^\.github$
+^build$
+^output$
+^\.venv$
+^\.Rproj\.user$
+^reproduce\.py$
