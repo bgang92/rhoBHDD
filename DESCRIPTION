@@ -1,0 +1,17 @@
+Package: rhoBHDD
+Type: Package
+Title: Data-Driven Rho-BH Multiple Testing with Side Information
+Version: 1.0.0
+Authors@R: c(person("Bowen", "Gang", role = "aut"),
+    person("Shenghao", "Qin", email = "shqin23@m.fudan.edu.cn", role = c("aut", "cre")),
+    person("Yin", "Xia", role = "aut"))
+Description: Implements cross-fitted data-driven rho-BH multiple testing
+    for standard normal null statistics. Covariates can inform both the
+    non-null proportion and the alternative density. Includes control
+    over the fold assignments and the null calibration draws.
+License: GPL-2
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, parallel
+URL: https://github.com/bgang92/rhoBHDD
+BugReports: https://github.com/bgang92/rhoBHDD/issues
